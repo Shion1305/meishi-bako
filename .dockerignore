@@ -1,0 +1,9 @@
+.git
+**/node_modules
+**/.next
+**/.env*
+**/*.tsbuildinfo
+**/playwright-report
+**/test-results
+**/next-env.d.ts
+bin

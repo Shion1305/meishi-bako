@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: Meishi Bako
+  version: 0.1.0
+  description: Read-only development preview. No private data or authentication.
+paths:
+  /healthz:
+    get:
+      operationId: health
+      responses:
+        '200':
+          $ref: '#/components/responses/Healthy'
+  /readyz:
+    get:
+      operationId: readiness
+      responses:
+        '200':
+          $ref: '#/components/responses/Healthy'
+  /api/v1/preview:
+    get:
+      operationId: getPreview
+      summary: A small, fixed set of fictional contacts for the UI preview
+      responses:
+        '200':
+          description: Preview directory
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [contacts]
+                properties:
+                  contacts:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/PreviewContact'
+components:
+  responses:
+    Healthy:
+      description: Service is available
+      content:
+        application/json:
+          schema:
+            type: object
+            required: [status]
+            properties:
+              status:
+                type: string
+                enum: [ok]
+  schemas:
+    PreviewContact:
+      type: object
+      required: [id, name, title, company, email, phone, location, tags, addedOn, favorite, note]
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        title:
+          type: string
+        company:
+          type: string
+        email:
+          type: string
+          format: email
+        phone:
+          type: string
+        location:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        addedOn:
+          type: string
+          format: date
+        favorite:
+          type: boolean
+        note:
+          type: string

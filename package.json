@@ -1,0 +1,26 @@
+{
+  "name": "meishi-bako",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "concurrently --kill-others --names api,web \"pnpm dev:api\" \"pnpm dev:web\"",
+    "dev:api": "go -C apps/api run ./cmd/server",
+    "dev:web": "pnpm --filter @meishi-bako/web dev",
+    "generate": "openapi-typescript api/openapi.yaml -o apps/web/src/lib/schema.d.ts",
+    "check:contract": "pnpm generate --check && tsc --noEmit --strict --skipLibCheck --resolveJsonModule --module nodenext api/contract.test.ts",
+    "lint": "pnpm --filter @meishi-bako/web lint && go -C apps/api vet ./...",
+    "typecheck": "pnpm --filter @meishi-bako/web typecheck",
+    "test": "go -C apps/api test -race ./...",
+    "test:e2e": "pnpm --filter @meishi-bako/web test:e2e",
+    "check": "pnpm check:contract && pnpm lint && pnpm typecheck && pnpm test",
+    "build": "go -C apps/api build -o ../../bin/meishi-api ./cmd/server && pnpm --filter @meishi-bako/web build"
+  },
+  "devDependencies": {
+    "concurrently": "10.1.0",
+    "openapi-typescript": "7.13.0",
+    "typescript": "5.9.3"
+  }
+}

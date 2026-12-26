@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+  <defs>
+    <linearGradient id="face" x1="0" x2=".87" y1="1" y2="0">
+      <stop stop-color="#141416"/><stop offset=".5" stop-color="#343438"/><stop offset="1" stop-color="#78787b"/>
+    </linearGradient>
+    <linearGradient id="edge" x1=".15" x2=".9" y1="1" y2="0">
+      <stop stop-color="#29292c"/><stop offset=".7" stop-color="#99999b"/><stop offset="1" stop-color="#262628"/>
+    </linearGradient>
+    <path id="panel" d="m0 0 124-67 123 67-123 67Z" fill="url(#face)" stroke="url(#edge)" stroke-width="1.3"/>
+  </defs>
+  <path fill="#1d1d1f" d="M0 0h400v230H0z"/>
+  <path fill="#fff" d="m26 36 19-10 19 10-19 10zm0 10 6-3 13 7 13-7 6 3-19 10zm0 10 6-3 13 7 13-7 6 3-19 10z"/>
+  <use href="#panel" x="246" y="247"/>
+  <use href="#panel" x="243" y="234"/>
+  <use href="#panel" x="240" y="221"/>
+  <use href="#panel" x="237" y="208"/>
+  <use href="#panel" x="234" y="195"/>
+  <use href="#panel" x="231" y="182"/>
+  <use href="#panel" x="228" y="169"/>
+  <use href="#panel" x="225" y="156"/>
+  <use href="#panel" x="222" y="143"/>
+  <use href="#panel" x="219" y="130"/>
+  <use href="#panel" x="216" y="117"/>
+  <use href="#panel" x="213" y="104"/>
+  <use href="#panel" x="210" y="91"/>
+  <use href="#panel" x="207" y="78"/>
+  <use href="#panel" x="204" y="65"/>
+</svg>

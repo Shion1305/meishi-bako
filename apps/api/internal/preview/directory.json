@@ -1,0 +1,288 @@
+{
+  "contacts": [
+    {
+      "id": "olivia-bennett",
+      "name": "Olivia Bennett",
+      "title": "Creative Director",
+      "company": "Forma",
+      "email": "olivia@forma.example",
+      "phone": "+1 415 555 0123",
+      "location": "San Francisco, CA",
+      "tags": [
+        "Design",
+        "Clients"
+      ],
+      "addedOn": "2026-06-23",
+      "favorite": true,
+      "note": "Met at Design Week. Olivia is putting together a new team for the packaging project."
+    },
+    {
+      "id": "ethan-park",
+      "name": "Ethan Park",
+      "title": "Co-founder & CEO",
+      "company": "Orbit",
+      "email": "ethan@orbit.example",
+      "phone": "+1 415 555 0126",
+      "location": "New York, NY",
+      "tags": [
+        "Partners",
+        "Technology"
+      ],
+      "addedOn": "2026-06-19",
+      "favorite": false,
+      "note": "Introduced by Marcus after the founders’ breakfast. Interested in a developer workshop."
+    },
+    {
+      "id": "yuki-tanaka",
+      "name": "Yuki Tanaka",
+      "title": "Landscape Architect",
+      "company": "Mori Studio",
+      "email": "yuki@moristudio.example",
+      "phone": "+1 415 555 0129",
+      "location": "Kyoto, Japan",
+      "tags": [
+        "Design",
+        "Conference"
+      ],
+      "addedOn": "2026-06-15",
+      "favorite": true,
+      "note": "Met at the Kyoto design forum. Ask about the courtyard garden at the next review."
+    },
+    {
+      "id": "marcus-chen",
+      "name": "Marcus Chen",
+      "title": "Product Designer",
+      "company": "Layers",
+      "email": "marcus@layers.example",
+      "phone": "+1 415 555 0132",
+      "location": "San Francisco, CA",
+      "tags": [
+        "Design",
+        "Technology"
+      ],
+      "addedOn": "2026-06-11",
+      "favorite": false,
+      "note": "We spoke about accessible design systems and component libraries."
+    },
+    {
+      "id": "sofia-rossi",
+      "name": "Sofia Rossi",
+      "title": "Brand Strategist",
+      "company": "Bloom",
+      "email": "sofia@bloom.example",
+      "phone": "+1 415 555 0135",
+      "location": "Milan, Italy",
+      "tags": [
+        "Clients",
+        "Design"
+      ],
+      "addedOn": "2026-06-07",
+      "favorite": false,
+      "note": "Planning a brand workshop with the packaging team next spring."
+    },
+    {
+      "id": "kenji-sato",
+      "name": "Kenji Sato",
+      "title": "Principal Architect",
+      "company": "Sora Architects",
+      "email": "kenji@soraarchitects.example",
+      "phone": "+1 415 555 0138",
+      "location": "Tokyo, Japan",
+      "tags": [
+        "Partners",
+        "Conference"
+      ],
+      "addedOn": "2026-06-03",
+      "favorite": true,
+      "note": "Presented the timber pavilion at the architecture symposium."
+    },
+    {
+      "id": "isabel-torres",
+      "name": "Isabel Torres",
+      "title": "Art Director",
+      "company": "Studio Sol",
+      "email": "isabel@studiosol.example",
+      "phone": "+1 415 555 0141",
+      "location": "Barcelona, Spain",
+      "tags": [
+        "Design",
+        "Conference"
+      ],
+      "addedOn": "2026-05-30",
+      "favorite": false,
+      "note": "Met at the print fair. Follow up about the summer exhibition."
+    },
+    {
+      "id": "james-wilson",
+      "name": "James Wilson",
+      "title": "Head of Engineering",
+      "company": "Outline",
+      "email": "james@outline.example",
+      "phone": "+1 415 555 0144",
+      "location": "London, UK",
+      "tags": [
+        "Technology",
+        "Clients"
+      ],
+      "addedOn": "2026-05-26",
+      "favorite": true,
+      "note": "Discussed an integration for shared workspaces."
+    },
+    {
+      "id": "hana-suzuki",
+      "name": "Hana Suzuki",
+      "title": "Founder",
+      "company": "Kinu",
+      "email": "hana@kinu.example",
+      "phone": "+1 415 555 0147",
+      "location": "Osaka, Japan",
+      "tags": [
+        "Partners",
+        "Design"
+      ],
+      "addedOn": "2026-05-22",
+      "favorite": false,
+      "note": "Exploring collaborations with local textile studios."
+    },
+    {
+      "id": "david-miller",
+      "name": "David Miller",
+      "title": "Design Lead",
+      "company": "Outline",
+      "email": "david@outline.example",
+      "phone": "+1 415 555 0150",
+      "location": "London, UK",
+      "tags": [
+        "Technology",
+        "Design"
+      ],
+      "addedOn": "2026-05-18",
+      "favorite": false,
+      "note": "James introduced us at a design critique."
+    },
+    {
+      "id": "emi-ito",
+      "name": "Emi Ito",
+      "title": "Project Manager",
+      "company": "Sora Architects",
+      "email": "emi@soraarchitects.example",
+      "phone": "+1 415 555 0153",
+      "location": "Kyoto, Japan",
+      "tags": [
+        "Partners"
+      ],
+      "addedOn": "2026-05-14",
+      "favorite": false,
+      "note": "Coordinating the site visit for the pavilion team."
+    },
+    {
+      "id": "noah-williams",
+      "name": "Noah Williams",
+      "title": "Illustrator",
+      "company": "Studio Sol",
+      "email": "noah@studiosol.example",
+      "phone": "+1 415 555 0156",
+      "location": "Barcelona, Spain",
+      "tags": [
+        "Design",
+        "Conference"
+      ],
+      "addedOn": "2026-05-10",
+      "favorite": false,
+      "note": "Shared sketches from the print fair."
+    },
+    {
+      "id": "maya-adams",
+      "name": "Maya Adams",
+      "title": "Partnerships Lead",
+      "company": "Orbit",
+      "email": "maya@orbit.example",
+      "phone": "+1 415 555 0159",
+      "location": "New York, NY",
+      "tags": [
+        "Partners",
+        "Technology"
+      ],
+      "addedOn": "2026-05-06",
+      "favorite": true,
+      "note": "Organizes the quarterly founders’ breakfast."
+    },
+    {
+      "id": "ren-mori",
+      "name": "Ren Mori",
+      "title": "Garden Designer",
+      "company": "Mori Studio",
+      "email": "ren@moristudio.example",
+      "phone": "+1 415 555 0162",
+      "location": "Kyoto, Japan",
+      "tags": [
+        "Design"
+      ],
+      "addedOn": "2026-05-02",
+      "favorite": false,
+      "note": "Working with Yuki on the courtyard garden."
+    },
+    {
+      "id": "ava-reed",
+      "name": "Ava Reed",
+      "title": "Design Director",
+      "company": "Bloom",
+      "email": "ava@bloom.example",
+      "phone": "+1 415 555 0165",
+      "location": "Milan, Italy",
+      "tags": [
+        "Clients",
+        "Conference"
+      ],
+      "addedOn": "2026-04-28",
+      "favorite": false,
+      "note": "Interested in sustainable packaging and print techniques."
+    },
+    {
+      "id": "luca-silva",
+      "name": "Luca Silva",
+      "title": "Studio Manager",
+      "company": "Kinu",
+      "email": "luca@kinu.example",
+      "phone": "+1 415 555 0168",
+      "location": "Osaka, Japan",
+      "tags": [
+        "Partners"
+      ],
+      "addedOn": "2026-04-24",
+      "favorite": false,
+      "note": "Coordinates textile sampling and production."
+    },
+    {
+      "id": "chloe-davis",
+      "name": "Chloe Davis",
+      "title": "Producer",
+      "company": "Forma",
+      "email": "chloe@forma.example",
+      "phone": "+1 415 555 0171",
+      "location": "San Francisco, CA",
+      "tags": [
+        "Clients"
+      ],
+      "addedOn": "2026-04-20",
+      "favorite": false,
+      "note": "Point of contact for packaging samples."
+    },
+    {
+      "id": "henry-kim",
+      "name": "Henry Kim",
+      "title": "Product Manager",
+      "company": "Layers",
+      "email": "henry@layers.example",
+      "phone": "+1 415 555 0174",
+      "location": "San Francisco, CA",
+      "tags": [
+        "Technology",
+        "Conference"
+      ],
+      "addedOn": "2026-04-16",
+      "favorite": false,
+      "note": "Met at the accessibility summit."
+    }
+  ]
+}

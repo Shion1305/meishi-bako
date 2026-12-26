@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: apps/api/go.mod
+          cache: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - run: test -z "$(gofmt -l apps/api)"
+      - run: pnpm check
+      - run: pnpm --filter @meishi-bako/web exec playwright install --with-deps --only-shell chromium
+      - run: docker compose up --build --wait --wait-timeout 120
+      - run: pnpm test:e2e
+        env:
+          E2E_BASE_URL: http://127.0.0.1:3000
+      - name: Verify unavailable API state
+        run: |
+          docker compose stop api
+          curl -fsS http://127.0.0.1:3000/ -o /tmp/unavailable.html
+          grep -q 'Directory unavailable' /tmp/unavailable.html
+      - if: failure()
+        run: docker compose logs
+      - if: always()
+        run: docker compose down

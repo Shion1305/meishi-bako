@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230">
+  <defs>
+    <pattern id="arcs" width="60" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 30a30 30 0 0 1 60 0m-6 0a24 24 0 0 0-48 0m6 0a18 18 0 0 1 36 0m-6 0a12 12 0 0 0-24 0m6 0a6 6 0 0 1 12 0" fill="none" stroke="#dad6b4"/>
+    </pattern>
+  </defs>
+  <path fill="#144940" d="M0 0h400v230H0z"/>
+  <path fill="url(#arcs)" d="M240 0h160v230H240Z"/>
+</svg>
