@@ -4,7 +4,7 @@
 
 **First useful outcome** — After an event, photograph both sides of a card, check the suggested fields, and record where you met. Months later, search for the event and a topic, find the person even if they have moved companies, and see which card or note supports the result.
 
-Next.js, Go, pnpm, open source and self-hosting are project requirements. The scope, license recommendation, architecture and performance budgets below are proposals. The [README](../README.md) tracks what runs today.
+Next.js, Go, pnpm, open source and self-hosting are project requirements. The scope, architecture and performance budgets below are proposals. The [README](../README.md) tracks what runs today.
 
 ## What to learn from existing open-source projects
 
@@ -116,9 +116,9 @@ These are test targets, not measured capacity. Record the hardware, dataset, ind
 
 Budget for images explicitly. One million two-sided cards averaging 1 MB per side require about 2 TB before derivatives, replicas and backups. Monitor request latency, database saturation, storage growth, queue age, OCR failures and correction rates without sending personal data off-host. Scale workers on queue age, API replicas on request saturation and search infrastructure on measured query costs. Keep a documented single-host Compose path.
 
-## Open-source launch
+## Open-source releases
 
-- **License decision before distribution** — Recommend [Apache-2.0](https://opensource.org/license/apache-2.0) for broad adoption and an explicit patent grant. If reciprocal source sharing by modified network deployments is the priority, consider [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.en.html#section13). The maintainer must choose. No license has been applied yet.
+- Include the [MIT License](../LICENSE) in source and binary distributions of Meishi Bako. Preserve the notices for third-party components.
 - Publish a contribution guide, code of conduct, private security reporting route, governance and support policy. Use small issues with acceptance tests and architectural decision records for public API changes. Keep real cards out of issues, telemetry, test data and screenshots.
 - Require type checks, lint, API contract checks, Go tests with the race detector, browser tests and container smoke tests. Add migration, isolation, restore and load suites as their milestones arrive.
 - For releases, provide versioned multi-architecture images, dependency and model notices, an SBOM, checksums, upgrade and rollback instructions, compatibility notes and a tested backup procedure. Document supported versions and review breaking changes publicly.

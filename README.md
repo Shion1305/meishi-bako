@@ -1,6 +1,6 @@
 # Meishi Bako
 
-A self-hosted business card directory built with Next.js and Go. The goal is to keep the original cards, contact profiles and the story of each meeting together on a server you control.
+Meishi Bako is an open-source, self-hosted business card directory built with Next.js and Go. The goal is to keep the original cards, contact profiles and the story of each meeting together on a server you control.
 
 **Current milestone · M0** — An interactive preview with 18 fictional contacts. Search for `Kyoto courtyard`, open a profile, filter by company or location, try the sample review flow or star a contact. Changes reset on reload. The preview has no accounts, persistent storage, uploads, live OCR or contact imports. Keep real contact data out of this build.
 
@@ -57,6 +57,6 @@ pnpm test:e2e
 - [api](api) contains the OpenAPI definition and a compile-time check against the embedded response.
 - [compose.yaml](compose.yaml) builds both services. [CI](.github/workflows/ci.yml) checks the contract, builds the containers, exercises the production UI and tests the API outage state.
 
-## Project status
+## License
 
-Development is private while the foundation is taking shape. The project is intended for open-source release. A project license has yet to be selected. Third-party components retain their respective licenses, including [DM Sans](apps/web/public/dm-sans-license.txt).
+Meishi Bako is licensed under the [MIT License](LICENSE). Third-party components retain their respective licenses, including [DM Sans](apps/web/public/dm-sans-license.txt).
